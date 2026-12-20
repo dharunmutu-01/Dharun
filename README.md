@@ -18,4 +18,4 @@ gcc main.c complaint.c vehicle.c schedule.c report.c config.c -o municipal
 # Windows: municipal.exe
 # Linux/macOS: ./municipal
 
-Author: Dharun Mutu
+Author: Dharun Baskar
